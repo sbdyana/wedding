@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>김동오 ♥ 양수빈 결혼합니다</title>
+<meta name="description" content="2027년 3월 13일 토요일 오후 2시 30분 | 티웨딩홀 투데이홀">
+<link rel="icon" type="image/svg+xml" href="images/icon-hearts.svg">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=20261204j-v2">
+</head>
+<body>
+
+<!-- ===================== INTRO SPLASH ===================== -->
+<div class="intro-splash" id="introSplash">
+  <div class="intro-splash-inner">
+    <p class="intro-splash-label">SAVE THE DATE</p>
+    <div class="intro-splash-deco"></div>
+    <p class="intro-splash-names">김동오 <span>&amp;</span> 양수빈</p>
+    <p class="intro-splash-date">2027. 03. 13</p>
+  </div>
+</div>
+
+<div class="page">
+
+  <!-- ===================== COVER ===================== -->
+  <section class="cover">
+    <div class="photo-box cover-photo">
+      <img class="ph-img" src="images/cover.jpg?v=v2a" alt="김동오, 양수빈 결혼합니다 - 2027.03.13 티웨딩 투데이홀" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+      <div class="photo-placeholder" style="display:none;">
+        <span>사진을 images/cover.jpg 로<br>넣어주세요</span>
+      </div>
+      <div class="gold-sparkles" id="coverSparkles"></div>
+    </div>
+  </section>
+
+  <!-- ===================== INTRO MESSAGE ===================== -->
+  <section class="intro">
+    <p class="intro-eng">WEDDING INVITATION</p>
+    <p class="intro-text">
+      함께 있으면 편안하고<br>
+      함께 있으면 웃음이 나는 사람.<br><br>
+      그 사람과 평생을 함께하기로 했습니다.<br>
+      따뜻한 봄날, 저희 두 사람의 새로운 시작을<br>
+      귀한 걸음으로 축복해 주시면 감사하겠습니다.
+    </p>
+    <div class="intro-names">
+      <span>신랑 김동오</span>
+      <span class="dot">·</span>
+      <span>신부 양수빈</span>
+    </div>
+  </section>
+
+  <!-- ===================== DATE / CALENDAR / COUNTDOWN ===================== -->
+  <section class="when">
+    <p class="section-title">WEDDING DAY</p> <br>
+    <p class="when-date">2027년 3월 13일 토요일 · 오후 2시 30분</p>
+    <p class="when-date-en">Saturday, March 13, 2027 | PM 2:30</p>
+
+    <div class="calendar">
+      <p class="calendar-month">2027. 03</p>
+      <div class="calendar-grid dow">
+        <span class="sun">일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span class="sat">토</span>
+      </div>
+      <div class="calendar-grid dates" id="calendarDates"></div>
+    </div>
+
+    <div class="countdown" id="countdown">
+      <div class="cd-item"><span class="cd-num" id="cd-days">00</span><span class="cd-label">DAYS</span></div>
+      <div class="cd-item"><span class="cd-num" id="cd-hours">00</span><span class="cd-label">HOURS</span></div>
+      <div class="cd-item"><span class="cd-num" id="cd-mins">00</span><span class="cd-label">MINUTES</span></div>
+      <div class="cd-item"><span class="cd-num" id="cd-secs">00</span><span class="cd-label">SECONDS</span></div>
+    </div>
+    <p class="dday-text" id="ddayText"></p>
+  </section>
+
+  <!-- ===================== FAMILY ===================== -->
+  <section class="family">
+    <div class="family-block">
+      <p class="family-role">신랑 <b>김동오</b></p>
+      <p class="family-parents">김경락 · 이경숙 의 아들</p>
+    </div>
+    <div class="family-divider">&amp;</div>
+    <div class="family-block">
+      <p class="family-role">신부 <b>양수빈</b></p>
+      <p class="family-parents">양월섭 · 이연숙 의 딸</p>
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section class="gallery">
+    <p class="section-title">GALLERY</p>
+    <p class="section-sub">Always by your side</p>
+    <div class="gallery-viewer">
+      <div class="gallery-scroll" id="galleryGrid">
+        <!-- 사진 슬롯: JS에서 채워짐 -->
+      </div>
+      <button class="gallery-nav prev" id="galleryPrev" aria-label="이전 사진">&#8249;</button>
+      <button class="gallery-nav next" id="galleryNext" aria-label="다음 사진">&#8250;</button>
+      <div class="gallery-hint-badge" id="galleryHintBadge">
+        <span class="hint-icon">&#9757;</span>
+        <span>밀어서 더 많은<br>이미지 보기</span>
+      </div>
+    </div>
+    <p class="gallery-counter" id="galleryCounter">1 / 1</p>
+  </section>
+
+  <!-- ===================== LOCATION ===================== -->
+  <section class="location">
+    <p class="section-title">LOCATION</p> <br>
+    <p class="location-name">티웨딩홀 투데이홀</p>
+    <p class="location-address">충청남도 천안시 동남구 목천읍 응원3길 27</p>
+
+    <div class="map-box" id="mapBox">
+      <div id="kakaoMap" class="kakao-map"></div>
+      <div class="map-placeholder" id="mapPlaceholder">
+        <span>지도 영역<br><small>(카카오맵 JavaScript 키를 연결하면<br>이 자리에 지도가 표시됩니다)</small></span>
+      </div>
+    </div>
+
+    <div class="map-buttons">
+      <a class="map-btn" id="btnKakao" href="#" target="_blank" rel="noopener">카카오맵</a>
+      <a class="map-btn" id="btnNaver" href="#" target="_blank" rel="noopener">네이버맵</a>
+      <a class="map-btn" id="btnTmap" href="#" target="_blank" rel="noopener">티맵</a>
+    </div>
+
+    <div class="transport">
+      <div class="transport-item">
+        <span class="transport-badge">자차</span>
+        <div class="transport-body">
+          <p class="transport-desc"><span class="num">①</span><span class="desc-text">내비게이션 : &lsquo;티웨딩천안&rsquo; 또는 &lsquo;0415557900&rsquo; 입력</span></p>
+          <p class="transport-desc"><span class="num">②</span><span class="desc-text">주소 검색 시 &lsquo;응원3길 27&rsquo; 입력</span></p>
+          <p class="transport-desc"><span class="num">③</span><span class="desc-text">타지역에서 고속도로 이용 시 <b>독립기념관IC</b>(구.목천IC, 6km·7분) 또는 <b>남천안IC</b>(3.5km·5분) 이용이 천안IC보다 편리합니다.</span></p>
+          <p class="transport-desc"><span class="num">④</span><span class="desc-text">주차장 안내는 주차요원의 안내를 받아주세요.</span></p>
+        </div>
+      </div>
+
+      <div class="transport-item">
+        <span class="transport-badge">기차 · 버스</span>
+        <div class="transport-body">
+          <p class="transport-desc"><span class="num">①</span><span class="desc-text"><b>천안역</b> 1번 출구 동부역에서 <b>24, 383, 400, 500번</b> 승차</span></p>
+          <p class="transport-desc"><span class="num">②</span><span class="desc-text"><b>세광엔리치빌</b> 정류장 하차</span></p>
+        </div>
+      </div>
+
+      <div class="transport-item">
+        <span class="transport-badge">셔틀</span>
+        <div class="transport-body">
+          <p class="transport-desc"><span class="num">①</span><span class="desc-text">예식 1시간 전부터 20분~30분 간격 운행</span></p>
+          <p class="transport-desc"><span class="num">②</span><span class="desc-text"><b>천안터미널</b> : 신세계백화점 옆 올리브영 앞</span></p>
+          <p class="transport-desc"><span class="num">③</span><span class="desc-text"><b>천안역</b> : 1번 출구 동부광장 건너편 GS25 앞</span></p>
+        </div>
+      </div>
+
+      <div class="transport-item">
+        <span class="transport-badge">대구 버스 대절</span>
+        <div class="transport-body">
+          <p class="transport-desc"><span class="num">①</span><span class="desc-text"><b>뉴평화관광 3915</b> (흰색 차량)</span></p>
+          <p class="transport-desc"><span class="num">②</span><span class="desc-text"><b>상인 롯데백화점</b> 오전 9시 30분</span></p>
+          <p class="transport-desc"><span class="num">③</span><span class="desc-text"><b>청구그린</b> 오전 9시 40분</span></p>
+          <p class="transport-desc"><span class="num">④</span><span class="desc-text"><b>성서 홈플러스</b> 돌계단 앞 오전 10시</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACCOUNT INFO ===================== -->
+  <section class="account">
+    <p class="section-title">마음 전하실 곳</p>
+    <p class="account-desc">참석이 어려우신 분들을 위해 계좌번호를 안내드립니다.<br>축하해 주시는 마음만으로도 감사합니다.</p>
+
+    <div class="accordion">
+      <button class="acc-header" data-target="acc-groom">
+        <span>신랑측에게</span>
+        <span class="acc-arrow">▾</span>
+      </button>
+      <div class="acc-body" id="acc-groom">
+        <div class="acc-card">
+          <div class="acc-card-header"><span class="role">신랑</span><span class="name">김동오</span></div>
+          <div class="acc-bank-box">
+            <div>
+              <p class="acc-bank-name">은행명</p>
+              <p class="acc-bank-num">000-000000-00-000</p>
+            </div>
+            <button class="copy-icon-btn" data-copy="000-000000-00-000" aria-label="계좌번호 복사">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </div>
+        <div class="acc-card">
+          <div class="acc-card-header"><span class="role">신랑 아버지</span><span class="name">김경락</span></div>
+          <div class="acc-bank-box">
+            <div>
+              <p class="acc-bank-name">은행명</p>
+              <p class="acc-bank-num">000-000000-00-000</p>
+            </div>
+            <button class="copy-icon-btn" data-copy="000-000000-00-000" aria-label="계좌번호 복사">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </div>
+        <div class="acc-card">
+          <div class="acc-card-header"><span class="role">신랑 어머니</span><span class="name">이경숙</span></div>
+          <div class="acc-bank-box">
+            <div>
+              <p class="acc-bank-name">은행명</p>
+              <p class="acc-bank-num">000-000000-00-000</p>
+            </div>
+            <button class="copy-icon-btn" data-copy="000-000000-00-000" aria-label="계좌번호 복사">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="accordion">
+      <button class="acc-header" data-target="acc-bride">
+        <span>신부측에게</span>
+        <span class="acc-arrow">▾</span>
+      </button>
+      <div class="acc-body" id="acc-bride">
+        <div class="acc-card">
+          <div class="acc-card-header"><span class="role">신부</span><span class="name">양수빈</span></div>
+          <div class="acc-bank-box">
+            <div>
+              <p class="acc-bank-name">은행명</p>
+              <p class="acc-bank-num">000-000000-00-000</p>
+            </div>
+            <button class="copy-icon-btn" data-copy="000-000000-00-000" aria-label="계좌번호 복사">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </div>
+        <div class="acc-card">
+          <div class="acc-card-header"><span class="role">신부 아버지</span><span class="name">양월섭</span></div>
+          <div class="acc-bank-box">
+            <div>
+              <p class="acc-bank-name">은행명</p>
+              <p class="acc-bank-num">000-000000-00-000</p>
+            </div>
+            <button class="copy-icon-btn" data-copy="000-000000-00-000" aria-label="계좌번호 복사">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </div>
+        <div class="acc-card">
+          <div class="acc-card-header"><span class="role">신부 어머니</span><span class="name">이연숙</span></div>
+          <div class="acc-bank-box">
+            <div>
+              <p class="acc-bank-name">은행명</p>
+              <p class="acc-bank-num">000-000000-00-000</p>
+            </div>
+            <button class="copy-icon-btn" data-copy="000-000000-00-000" aria-label="계좌번호 복사">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SHARE ===================== -->
+  <section class="share">
+    <p class="share-dday" id="shareDday"></p>
+    <p class="share-quote">화환은 정중히 사양합니다.<br>따뜻한 마음에 깊이 감사드립니다.</p>
+    <p class="footer-credit">김동오 &amp; 양수빈 2027. 03. 13</p>
+  </section>
+
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <img id="lightboxImg" src="" alt="확대 이미지">
+</div>
+
+<div class="toast" id="toast"></div>
+
+<!--
+  카카오맵을 화면에 띄우려면 Kakao Developers(https://developers.kakao.com)에서
+  발급받은 JavaScript 키를 아래 YOUR_KAKAO_JS_KEY 자리에 넣어주세요.
+  (앱 생성 → 플랫폼 → Web에 사이트 도메인 등록 필요, 로컬 테스트는 http://localhost 등록)
+-->
+<script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=7f3103cd729f4bd7dddd65555087562b&libraries=services&autoload=false"></script>
+<script src="js/script.js?v=20261204j-v2"></script>
+</body>
+</html>
